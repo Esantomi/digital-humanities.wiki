@@ -1,4 +1,3 @@
-# DH wiki
 DHaein의 DH wiki에 오신 것을 환영합니다.
 
 본 repository의 lectures 폴더에 있는 markdown 자료들을 추후 이곳으로 업로드할 생각입니다.
