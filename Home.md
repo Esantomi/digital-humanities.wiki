@@ -12,6 +12,11 @@ DHaein의 DH wiki에 오신 것을 환영합니다.
 - [한문문법I](https://github.com/Esantomi/digital-humanities/wiki/%ED%95%9C%EB%AC%B8%EB%AC%B8%EB%B2%95I)
 - [한국문학과문화론](https://github.com/Esantomi/digital-humanities/wiki/%ED%95%9C%EA%B5%AD%EB%AC%B8%ED%95%99%EA%B3%BC%EB%AC%B8%ED%99%94%EB%A1%A0)
 
+## 논문 관련
+- `예) 디지털 인문학 논문 데이터 명기`  
+  ![image](https://user-images.githubusercontent.com/61646760/166422423-7d6cba86-483e-4dd7-a2aa-accbd01d1029.png)
+  - 출처 : 조원희. 네트워크 분석을 통해 본 원제국(元帝國) 성종-무종-인종 시기 조정(朝廷) - 몽골의 ‘한화’를 반박하는 또 하나의 방법론.
+
 ## 발제 자료
 ### 2022
 - [DH 스터디 발제문 : 류정민, ｢디지털 방법론과 문학 연구의 신형식주의 - 문학 실험실(Literary Lab)을 중심으로 -｣](https://haechandeo.me/ppt-literary-lab/)
