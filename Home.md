@@ -42,6 +42,7 @@ DHaein의 DH wiki에 오신 것을 환영합니다.
 ### Github
 #### 형태소 분석
 - [Kiwi(지능형 한국어 형태소 분석기)](https://github.com/bab2min/Kiwi)
+- [어듸메 - 한국어 고문헌 검색기](https://akorn.bab2min.pe.kr/)
 #### 인공지능
 - [KcBERT: Korean comments BERT](https://github.com/Beomi/KcBERT)
 - [baikalnlpy](https://github.com/baikalai/baikalnlpy)
