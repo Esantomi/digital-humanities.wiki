@@ -28,6 +28,15 @@ DHaein의 DH wiki에 오신 것을 환영합니다.
 - [THE DIGITAL HUMANITIES INSTITUTE | SHEFFIELD](https://www.dhi.ac.uk/)
 - [Machine Vision & Learning research group at the LMU of Munich : Computer Vision in the Digital Humanities](https://ommer-lab.com/research/computer-vision-in-the-digital-humanities/)
 ### Github
+#### 형태소 분석
+- [Kiwi(지능형 한국어 형태소 분석기)](https://github.com/bab2min/Kiwi)
+#### 인공지능
+- [KcBERT: Korean comments BERT](https://github.com/Beomi/KcBERT)
+- [baikalnlpy](https://github.com/baikalai/baikalnlpy)
+#### 데이터 셋
 - [AwesomeKorean_Data : 한국어 데이터 세트 링크](https://github.com/songys/AwesomeKorean_Data)
+#### 라이브러리
+- [hanja: 한자-한글 변환 라이브러리](https://github.com/suminb/hanja)
 - [Digital Humanities Toolkit](https://github.com/pacian/Digital-Humanities-Toolkit)
+#### 강의&세미나
 - [Deep Learning and Digital Humanities Seminar](https://github.com/SteffenEger/dldh)
