@@ -5,14 +5,17 @@ DHaein의 DH wiki에 오신 것을 환영합니다.
 - 아래 링크를 통해 정리한 자료를 살펴볼 수 있습니다.
 
 ## DH 강의
-- [인문정보데이터베이스](https://github.com/Esantomi/digital-humanities/wiki/%EC%9D%B8%EB%AC%B8%EC%A0%95%EB%B3%B4%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4)
-- [인문지식처리와통계](https://github.com/Esantomi/digital-humanities/wiki/%EC%9D%B8%EB%AC%B8%EC%A7%80%EC%8B%9D%EC%B2%98%EB%A6%AC%EC%99%80%ED%86%B5%EA%B3%84)
+### 1차
+- [인문정보데이터베이스](https://github.com/Esantomi/digital-humanities/wiki/인문정보데이터베이스)
+- [인문지식처리와통계](https://github.com/Esantomi/digital-humanities/wiki/인문지식처리와통계)
 - [드론 특강](https://github.com/Esantomi/digital-humanities/wiki/드론-특강)
 - [파빌리온 특강](https://github.com/Esantomi/digital-humanities/wiki/파빌리온-특강)
+### 2차
+- [전자문서와하이퍼텍스트](https://github.com/Esantomi/digital-humanities/wiki/전자문서와하이퍼텍스트)
 
 ## 비DH 강의
-- [한문문법I](https://github.com/Esantomi/digital-humanities/wiki/%ED%95%9C%EB%AC%B8%EB%AC%B8%EB%B2%95I)
-- [한국문학과문화론](https://github.com/Esantomi/digital-humanities/wiki/%ED%95%9C%EA%B5%AD%EB%AC%B8%ED%95%99%EA%B3%BC%EB%AC%B8%ED%99%94%EB%A1%A0)
+- [한문문법I](https://github.com/Esantomi/digital-humanities/wiki/한문문법I)
+- [한국문학과문화론](https://github.com/Esantomi/digital-humanities/wiki/한국문학과문화론)
 
 ## 논문 관련
 - 학위 논문
