@@ -12,6 +12,7 @@ DHaein의 DH wiki에 오신 것을 환영합니다.
 - [파빌리온 특강](https://github.com/Esantomi/digital-humanities/wiki/파빌리온-특강)
 ### 2차
 - [전자문서와하이퍼텍스트](https://github.com/Esantomi/digital-humanities/wiki/전자문서와하이퍼텍스트)
+- [인문정보편찬연구II](https://github.com/Esantomi/digital-humanities/wiki/인문정보편찬연구II)
 
 ## 비DH 강의
 - [한문문법I](https://github.com/Esantomi/digital-humanities/wiki/한문문법I)
