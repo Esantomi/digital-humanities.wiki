@@ -14,6 +14,7 @@ DHaein의 DH wiki에 오신 것을 환영합니다.
 - [전자문서와하이퍼텍스트](https://github.com/Esantomi/digital-humanities/wiki/전자문서와하이퍼텍스트)
 - [멀티미디어콘텐츠](https://github.com/Esantomi/digital-humanities/wiki/멀티미디어콘텐츠)
 - [인문정보편찬연구II](https://github.com/Esantomi/digital-humanities/wiki/인문정보편찬연구II)
+- [연구개발프로젝트수행방법론](https://github.com/Esantomi/digital-humanities/wiki/연구개발프로젝트수행방법론)
 
 ## 비DH 강의
 - [한문문법I](https://github.com/Esantomi/digital-humanities/wiki/한문문법I)
