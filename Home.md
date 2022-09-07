@@ -17,8 +17,11 @@ DHaein의 DH wiki에 오신 것을 환영합니다.
 - [연구개발프로젝트수행방법론](https://github.com/Esantomi/digital-humanities/wiki/연구개발프로젝트수행방법론)
 
 ## 비DH 강의
+### 1차
 - [한문문법I](https://github.com/Esantomi/digital-humanities/wiki/한문문법I)
 - [한국문학과문화론](https://github.com/Esantomi/digital-humanities/wiki/한국문학과문화론)
+### 2차
+- [한문문법II](https://github.com/Esantomi/digital-humanities/wiki/한문문법II)
 
 ## 논문 관련
 - 학위 논문
