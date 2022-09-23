@@ -51,8 +51,45 @@
   - ‘사실과 문맥 데이터’에는 ‘다양한 관점’에서 서로 관계가 있다고 판단된 많은 정보들이 포함된다.
     - 그 가운데 ‘특정한 관점’에서 일련의 데이터를 엮어서 이론이나 이야기를 표현하고자 할 경우, ‘사실과 문맥 데이터’의 특정 노드들을 선택적으로 재이용(reuse)하는 스토리텔링 데이터를 만들 수 있다.
 - 스토리텔링/시맨틱 데이터 예시
-  - [단명한 어린 세자, 문효세자의 창덕궁](http://dh.aks.ac.kr/hanyang2/wiki/index.php/S2022-R1-41)
+  - [S2022-R1-41 : 단명한 어린 세자, 문효세자의 창덕궁](http://dh.aks.ac.kr/hanyang2/wiki/index.php/S2022-R1-41)
     - [E2022-R1-41A : 정조의 기쁨, 문효세자의 탄생](http://dh.aks.ac.kr/hanyang2/wiki/index.php/S2022-R1-41A)
     - [E2022-R1-41B : 문효세자와 스승 보양관의 첫 만남](http://dh.aks.ac.kr/hanyang2/wiki/index.php/S2022-R1-41B)
     - [E2022-R1-41C : 생후 22개월에 왕세자가 된 문효세자](http://dh.aks.ac.kr/hanyang2/wiki/index.php/S2022-R1-41C)
     - [E2022-R1-41D : 문효세자, 만 3세에 단명하다](http://dh.aks.ac.kr/hanyang2/wiki/index.php/S2022-R1-41D)
+  - 스토리 데이터 내 관계
+    ```
+    <!--
+    #Links
+    S2022-R1-41 	E2022-R1-41A hasPart
+    S2022-R1-41 	E2022-R1-41B hasPart
+    S2022-R1-41 	E2022-R1-41C hasPart
+    S2022-R1-41 	E2022-R1-41D hasPart
+    
+    #End
+    -->
+    ```
+  - 시맨틱 데이터 내 관계
+    ```
+    ===Contextual Relations===
+    
+    {|class="wikitable" style="width:54%"
+    ! source || target || relation || attribute || note
+    |-
+    | [[S2022-R1-41]] 	|| [[E2022-R1-41A]] 	|| [[hasPart]] || || 정조의 기쁨, 문효세자의 탄생
+    |-
+    | [[S2022-R1-41]] 	|| [[E2022-R1-41B]] 	|| [[hasPart]] || || 문효세자와 스승 보양관의 첫 만남
+    |-
+    | [[S2022-R1-41]] 	|| [[E2022-R1-41C]] 	|| [[hasPart]] || || 생후 22개월에 왕세자가 된 문효세자
+    |-
+    | [[S2022-R1-41]] 	|| [[E2022-R1-41D]] 	|| [[hasPart]] || || 문효세자, 만 3세에 단명하다
+    |-
+    | [[E2022-R1-41A]] 	|| [[E2022-R1-41B]] 	|| [[isPreviousInSequenceTo]] || || 
+    |-
+    | [[E2022-R1-41B]] 	|| [[E2022-R1-41C]] 	|| [[isPreviousInSequenceTo]] || || 
+    |-
+    | [[E2022-R1-41C]] 	|| [[E2022-R1-41D]] 	|| [[isPreviousInSequenceTo]] || || 
+    |-
+    |}
+    
+    * [[Ontology:EKC 2022:Relation]]
+    ```
