@@ -58,6 +58,7 @@
 ### EKC 데이터 모델
 - **[EKC(Encyves of Korean Culture) 데이터 모델](http://dh.aks.ac.kr/hanyang2/wiki/index.php/Ontology:EKC_2021)**
   - 한국의 전통문화 속의 역사적 사실 관계 및 그 사실의 문헌적 근거에 관한 지식을 데이터화하기 위해 개발한 온톨로지 스키마이다.
+    - 한국학중앙연구원 디지털인문학연구소에서 2016년에 처음 제정하고, 매년 확장해 오고 있다.
   - EKC 모델의 여섯 데이터 섹션  
     ![image](https://user-images.githubusercontent.com/61646760/191872344-41fc509b-1dbd-47c4-b37e-7ee7e7e80ef9.png)
     - 출처 : 김현;강혜원, [｢고고학술정보 데이터 아카이빙 전략과 구현 방안｣](http://dh.aks.ac.kr/~tutor/Documents/PDF/2022/고고학술정보아카이빙전략_v3.pdf)
@@ -109,3 +110,5 @@
     
     * [[Ontology:EKC 2022:Relation]]
     ```
+### 과제
+- [ ] 스토리텔링 데이터 구축해 보기
