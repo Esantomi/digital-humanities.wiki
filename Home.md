@@ -34,10 +34,14 @@ DHaein의 DH wiki에 오신 것을 환영합니다.
 
 ## 발제 자료
 ### 2022
-- [DH 스터디 발제문 : 류정민, ｢디지털 방법론과 문학 연구의 신형식주의 - 문학 실험실(Literary Lab)을 중심으로 -｣](https://haein.info/ppt-literary-lab/)
+#### 스터디
+- [DH 스터디 발제 : 류정민, ｢디지털 방법론과 문학 연구의 신형식주의 - 문학 실험실(Literary Lab)을 중심으로 -｣](https://haein.info/ppt-literary-lab/)
 - [생초보를 위한 GIT & GITHUB 입문](https://haein.info/ppt-github/)
 - [DH 스터디 발제 : 박소영, ｢『햄릿』의 혐오감정 해석의 역사와 인공지능 감정 네트워크 분석｣](https://haein.info/ppt-hamlet-ai)
+#### 멀티미디어콘텐츠
 - [멀티미디어콘텐츠의이해 강의용 프레젠테이션](https://haein.info/ppt-multimedia-contents)
+- [멀티미디어콘텐츠서비스환경구축 강의용 프레젠테이션](https://haein.info/ppt-cloud-computing-AWS/)
+- [미디어위키의이해와설치 강의용 프레젠테이션](https://haein.info/ppt-mediawiki/)
 
 ## 참고 자료
 ### Open data portal
