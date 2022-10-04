@@ -23,6 +23,9 @@ DHaein의 DH wiki에 오신 것을 환영합니다.
 ### 2차
 - [한문문법II](https://github.com/Esantomi/digital-humanities/wiki/한문문법II)
 
+## 개인 학습
+- [Azure Fundamentals](https://github.com/Esantomi/digital-humanities/wiki/Azure-Fundamentals)
+
 ## 논문 관련
 - 학위 논문
   - 석사 3학기 초까지 목차가 나와야 하고, 3학기에는 실제로 논문 작업을 수행해야 함.
