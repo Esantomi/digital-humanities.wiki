@@ -1,0 +1,3 @@
+- 사용량 기반 모델
+  - **CapEx**(Capital expenditure, 자본 지출) : 유형 리소스를 구입하거나 보호하기 위한 일회성 선불 지출
+  - **OpEx**(Operational Expenditure, 운영 지출) : 시간이 지남에 따라 서비스 또는 제품에 지출되는 비용
