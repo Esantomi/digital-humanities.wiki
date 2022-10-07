@@ -4,6 +4,9 @@
 - [4주차. 스토리텔링/시맨틱 데이터](#4주차-스토리텔링시맨틱-데이터)
   - [시맨틱 데이터 아카이브](#시맨틱-데이터-아카이브)
   - [EKC 데이터 모델](#EKC-데이터-모델)
+- [5주차. 광주 문화예술 인문스토리](#5주차-광주-문화예술-인문스토리)
+  - [광주 문화예술 인문스토리](#광주-문화예술-인문스토리)
+  - [RDF](#RDF)
 
 ### 강의 페이지
 - [인문정보편찬연구II 2022](http://dh.aks.ac.kr/Edu/wiki/index.php/인문정보편찬연구II_2022)
@@ -112,3 +115,25 @@
     ```
 ### 과제
 - [ ] 스토리텔링 데이터 구축해 보기
+
+## 5주차. 광주 문화예술 인문스토리
+### 광주 문화예술 인문스토리
+- [광주 문화예술 인문스토리 플랫폼](http://dh.aks.ac.kr/~gwangju/wiki/index.php/대문)
+  - 예시 : [용전들노래](http://dh.aks.ac.kr/~gwangju/wiki/index.php/용전들노래)
+### RDF
+- **RDF(Resource Description Framework)**  
+  ![image](https://user-images.githubusercontent.com/61646760/194448946-8eb577b0-1618-4e30-acd2-569dd0e1684b.png)
+  - Resource
+    - 자원은 ‘웹상에 존재하는 모든 것’을 의미함 (즉, 웹 안에 있는 모든 자료들을 의미함)
+      - 이것이 추상적인 개념(intangible)일지라도 자원이라 부름
+    - 이러한 자원은 온톨로지(Ontology)에서 Entity로 표현됨
+  - Description
+    - 자원을 ‘기술’한다는 것의 의미?
+    - 자원은 Attributes와 Relationships로 표현됨
+    - 즉, Entity가 가지는 특성이 Attributes로 표현되고, Entity와 Entity 사이의 관계를 표현하는 것이 Relationships
+  - Framework
+    - 프레임워크는 공학적 언어로 표현된 Resource Description을 기계가 읽고 이해할 수 있는 방식으로 구조를 제공한다는 것
+    - 첫 번째로 이 프레임워크는 Graph 구조를 따름
+      - node와 edge로 구성된 그래프이나 ① 방향성이 존재하고(directed) ② 방향에 의미가 붙여진(labeled) 그래프 구조를 사용함
+    - 두 번째로 데이터 모델을 읽어 들일 수 있는 언어(languages)가 필요하고, 이 언어를 위해 문법(syntax)이 존재함
+  - 참고 : [[Knowledge Graph] 1. What is RDF? RDF란 무엇인가?](https://givemetarte.github.io/knowledge-graph/what-is-rdf/)
