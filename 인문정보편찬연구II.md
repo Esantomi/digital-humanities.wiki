@@ -113,6 +113,8 @@
     
     * [[Ontology:EKC 2022:Relation]]
     ```
+### 과제
+- [ ] 스토리텔링 데이터 구축해 보기
 
 ## 5주차. 광주 문화예술 인문스토리
 ### 광주 문화예술 인문스토리
@@ -136,5 +138,4 @@
     - 두 번째로 데이터 모델을 읽어 들일 수 있는 언어(languages)가 필요하고, 이 언어를 위해 문법(syntax)이 존재함
   - 참고 : [[Knowledge Graph] 1. What is RDF? RDF란 무엇인가?](https://givemetarte.github.io/knowledge-graph/what-is-rdf/)
 ### 과제
-- [ ] 스토리텔링 데이터 구축해 보기
 - [ ] 하던 과업 다 마무리 짓고 엑셀로 작성해서 이 선생님께 제출
