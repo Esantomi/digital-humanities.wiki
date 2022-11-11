@@ -11,14 +11,25 @@
 - [8주차. 한양도성 사업 피드백 (1)](#8주차-한양도성-사업-피드백-1)
 - [9주차. 한양도성 사업 피드백 (2)](#9주차-한양도성-사업-피드백-2)
 
+### 강의 계획서
+![image](https://user-images.githubusercontent.com/61646760/191874759-ca818a00-8688-4643-ae7b-97980972a14d.png)
+
 ### 강의 페이지
 - [인문정보편찬연구II 2022](http://dh.aks.ac.kr/Edu/wiki/index.php/인문정보편찬연구II_2022)
   - [김현, 「고고학술정보 데이터 아카이빙 전략과 구현 방안」, "고고학술정보디지털대전환" 국제학술심포지움, 2022. 9. 28.](http://dh.aks.ac.kr/~tutor/Documents/PDF/2022/고고학술정보아카이빙전략_v3.pdf)
   - [김현, 「한양도성 타임머신 - 인문학적 과제와 시맨틱 데이터 아카이브」, 제3차 디지털 유산 국제 심포지움, 2021. 12. 2.](http://dh.aks.ac.kr/~tutor/Documents/PDF/2021/DigitalHeritage2021_HyeonKim.pdf)
   - [김현, 「유교문화 디지털 아카이브를 위한 디지털 큐레이션 모델」, 세계유교문화박물관 디지털 아카이브 마스터플랜 연구, 2020. 3. 국학진흥원.](http://dh.aks.ac.kr/~tutor/Documents/PDF/2020/DigitalCuration.pdf)
 
-### 강의 계획서
-![image](https://user-images.githubusercontent.com/61646760/191874759-ca818a00-8688-4643-ae7b-97980972a14d.png)
+### 시험 방법
+- 20분간 미니학술대회를 개최, 이것으로써 기말평가를 실시
+  - 일시 : 22/12/16
+  - 본인 주제에 대한 데이터 네트워크를 구축하고, 이를 활용하여 스토리를 탐구한 것을 발표
+    - 아래의 발표를 참고하여 준비
+      - KADH2022 [야진찬](http://www.digerati.kr/mediawiki/index.php/Kadh2022_S2-P1)
+      - KADH2022 [고종 신문물](http://www.digerati.kr/mediawiki/index.php/Kadh2022_S2-P2)
+  - 2인까지 공동발표 가능
+    - 리포팅은 따로
+    - 본인 기여 부분 등 명시
 
 ## 1주차. 전산화, 디지털화, 디지털 전환
 - 전산화, 디지털화, 디지털 전환
