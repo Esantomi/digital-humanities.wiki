@@ -22,6 +22,7 @@ DHaein의 DH wiki에 오신 것을 환영합니다.
 - [한국문학과문화론](https://github.com/Esantomi/digital-humanities/wiki/한국문학과문화론)
 ### 2차
 - [한문문법II](https://github.com/Esantomi/digital-humanities/wiki/한문문법II)
+- [정보 시각화 특강](https://github.com/Esantomi/digital-humanities/wiki/정보-시각화-특강)
 
 ## 개인 학습
 - [Azure Fundamentals](https://github.com/Esantomi/digital-humanities/wiki/Azure-Fundamentals)
