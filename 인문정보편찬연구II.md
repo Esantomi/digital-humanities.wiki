@@ -193,3 +193,11 @@
   - [`NewDataUpload.sql`](https://github.com/Esantomi/digital-humanities/blob/main/인문정보편찬연구II/NewDataUpload.sql)
 
 ## 12주차. 한양도성 사업 피드백 (5)
+- **전거 통제(典據統制, Authority control)**
+  - 정의
+    - 문헌정보학에서 도서 목록이나 서지 자료의 표목으로 사용되는 이름, 주제, 표제 등을 일관성 있게 채택하도록 관리하는 기법
+    - In information science, authority control is a process that organizes information, for example in library catalogs, by using a single, distinct spelling of a name (heading) or a numeric identifier for each topic.
+  - 예시
+    - [한양도성 관련 전거 목록](http://dh.aks.ac.kr/hanyang2/wiki/index.php/문헌:참고문헌)
+### 과제
+- [ ] 동궐도 tif 파일 참고해서 Architecture 노드 attribute 컬럼에 동궐도 첩-면-건물번호 기입 작업하기 (e.g. 함인정: 06-04-13)
