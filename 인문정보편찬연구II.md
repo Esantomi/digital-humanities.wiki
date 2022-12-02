@@ -12,7 +12,8 @@
 - [9주차. 한양도성 사업 피드백 (2)](#9주차-한양도성-사업-피드백-2)
 - [10주차. 한양도성 사업 피드백 (3)](#10주차-한양도성-사업-피드백-3)
 - [11주차. 한양도성 사업 피드백 (4)](#11주차-한양도성-사업-피드백-4) 
-- [12주차. 한양도성 사업 피드백 (5)](#12주차-한양도성-사업-피드백-5) 
+- [12주차. 한양도성 사업 피드백 (5)](#12주차-한양도성-사업-피드백-5)
+- [13주차. 한양도성 데이터 DB 업로드 및 검토](#13주차-한양도성-데이터-DB-업로드-및-검토)
 
 ### 강의 계획서
 ![image](https://user-images.githubusercontent.com/61646760/191874759-ca818a00-8688-4643-ae7b-97980972a14d.png)
@@ -200,4 +201,123 @@
   - 예시
     - [한양도성 관련 전거 목록](http://dh.aks.ac.kr/hanyang2/wiki/index.php/문헌:참고문헌)
 ### 과제
-- [ ] 동궐도 tif 파일 참고해서 Architecture 노드 attribute 컬럼에 동궐도 첩-면-건물번호 기입 작업하기 (e.g. 함인정: 06-04-13)
+- [X] 동궐도 tif 파일 참고해서 Architecture 노드 attribute 컬럼에 동궐도 첩-면-건물번호 기입 작업하기 (e.g. 함인정: 06-04-13)
+
+## 13주차. 한양도성 데이터 DB 업로드 및 검토
+- 디지털인문학?
+  - 빅데이터
+  - 크라우드소싱
+    - 나 혼자는 할 수 없다. 공동의 자산에 대해 공동의 노력을 기울여야 함
+    - 어떻게 협업을 할 것인가? 훈련받은 개인은 부품의 역할만 수행. 그러나 근대 이래 공교육은 이에 집중함
+  - 문외한들의 트집에 주눅 들 필요 없음
+    - 프로젝트는 돈벌이를 위해 하고, 연구는 개인이 책을 보고 하는 것?
+    - 프로젝트 결과물이 곧 연구에 직결될 수 있음!
+### 결과물 및 DB 업로드
+- `2022한양도성_시맨틱데이터_인문정보학_종합_221202_v6(최종버전).xlsx`  
+  ![image](https://user-images.githubusercontent.com/61646760/205189681-8eedfad2-8a72-4acc-8f16-1a3220cef376.png)
+- 데이터 검토 및 수정용 SQL 문
+  ```
+  /* 인문정보편찬연구II (22.12.02) */
+
+  USE hanyang2022
+
+
+  --DecNode 조회
+  select * from DecNode$
+
+  select * from DecNode$
+  	where 최종수정id is NULL
+
+  --최종수정 id 중복 확인용
+  select distinct 최종수정id from DecNode$
+
+  select 최종수정id, count(*) from DecNode$
+  	group by 최종수정id
+  	having count(*) > 1
+
+  select * from DecNode$
+  	where 최종수정id='E2022-R2-09B'
+
+  --중복 데이터 삭제
+  /*
+  delete DecNode$
+  	where 최종수정id='E2022-R2-09B'
+  	and iconUrl='http://dh.aks.ac.kr/~hanyang2/icon/episode.png'
+  */
+
+
+  --node2022Dec02 조회
+  select * from node2022Dec02$
+
+  select * from node2022Dec02$
+  	where id is NULL
+
+  --id, class, label 중 NULL 값이 있는지 조회
+  select * from node2022Dec02$
+  	where id is NULL or class is NULL or label is NULL
+
+  --NULL 값 수정
+  update Node2022Dec02$
+  	set class='Actor', groupName ='인물군'
+  	where id='장생보연지무동'
+
+  update Node2022Dec02$
+  	set label='정순왕후'
+  	where id='정순왕후'
+
+  select distinct groupName from hanyang2022Data
+  	where class='Actor'
+
+  --join 문
+  select a.* from Node2022Dec02$ as a
+  	join hanyang2022Data as b
+  	on a.id=b.id
+
+  --left join 문
+  select a.* from Node2022Dec02$ as a
+  	left join hanyang2022Data as b
+  	on a.id=b.id
+
+  --insert 문
+  /*
+  insert hanyang2022Data
+  	select a.* from Node2022Dec02$ as a
+    		left join hanyang2022Data as b
+    		on a.id=b.id
+    		where b.id is NULL
+  */
+
+
+  --hanyang2022Links 조회
+  select * from hanyang2022Links
+
+  select * from hanyang2022Links as a
+  	join Delete2022Dec02$ as b
+  	on a.source=b.source and a.target=b.target and a.relation=b.relation
+
+  --delete문
+  /*
+  delete hanyang2022Links
+  	from hanyang2022Links as a
+  	join Delete2022Dec02$ as b
+  	on a.source=b.source and a.target=b.target and a.relation=b.relation
+  */
+
+
+  --Link2022Dec02 조회
+  select * from Link2022Dec02$
+
+  select source, target, relation, count(*) from Link2022Dec02$
+  	group by source, target, relation
+  	having count(*) > 1
+
+  --제거대상 view 생성
+  create view 제거대상 as
+  	select source, target, relation, count(*) from Link2022Dec02$
+  	group by source, target, relation
+  	having count(*) > 1
+
+  select * from 제거대상
+  ```
+### 과제
+- [ ] 스토리 제작 및 DB 업로드 (네트워크로 볼 수 있도록)
