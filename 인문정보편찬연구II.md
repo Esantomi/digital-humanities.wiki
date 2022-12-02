@@ -313,11 +313,52 @@
 
   --제거대상 view 생성
   create view 제거대상 as
-  	select source, target, relation, count(*) from Link2022Dec02$
+  	select source, target, relation, count(*) as occurence from Link2022Dec02$
   	group by source, target, relation
   	having count(*) > 1
 
   select * from 제거대상
+
+  --delete 문
+  /*
+  delete Link2022Dec02$
+  	select a.* from Link2022Dec02$ as a
+    		join hanyang2022Links as b
+    		on a.source=b.source and a.target=b.target and a.relation=b.relation
+  */
+
+  select * from Link2022Dec02$
+
+  select source, target, relation, count(*) as occurence from Link2022Dec02$
+  	group by source, target, relation
+  	having count(*) > 1
+
+  select * from Link2022Dec02$ as a
+  	join 제거대상 as b
+  	on a.source=b.source and a.target=b.target and a.relation=b.relation
+
+  /*
+  delete Link2022Dec02$
+  	select * from Link2022Dec02$ as a
+    		join 제거대상 as b
+    		on a.source=b.source and a.target=b.target and a.relation=b.relation
+  */
+
+  select * from 제거대상
+
+  --제거대상 view 제거
+  drop view 제거대상
+
+  --insert 문
+  insert into hanyang2022Links
+  	select * from Link2022Dec02$
+
+
+  --한양 노드 조회
+  select * from hanyang2022Data
+
+  --한양 릴레이션 조회
+  select * from hanyang2022Links
   ```
 ### 과제
 - [ ] 스토리 제작 및 DB 업로드 (네트워크로 볼 수 있도록)
