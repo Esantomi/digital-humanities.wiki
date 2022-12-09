@@ -377,6 +377,8 @@
   - [광주극장](https://hubs.mozilla.com/M3q6WeY)
   - [건축사](https://hubs.mozilla.com/8JFCY2v/0001)
   - [5·18 추모공간](https://hubs.mozilla.com/YuLEPak/worthy-lime-picnic)
-
+### 업무
+- [ ] [2022 시맨틱 데이터 검색](http://dh.aks.ac.kr/hanyang2/wiki/index.php/Query_2022)에서 `photoalbum:창덕궁:진선문`을 검색했을 때 'dh.aks.ac.kr에서 연결을 거부했습니다' 오류가 뜨는 경우가 있음. 문제 없이 잘 되는 사람도 있으니 개별 브라우저 세팅의 문제인 듯한데 진단 필요!
+  - `chrome://flags/`의 strict site isolation 옵션은 없어짐
 ## 15주차. 주니어 학술대회
 - [2022 인문정보학 주니어 학술대회](http://dh.aks.ac.kr/Edu/wiki/index.php/2022_인문정보학_주니어_학술대회)
