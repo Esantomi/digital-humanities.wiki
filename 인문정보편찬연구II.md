@@ -378,7 +378,14 @@
   - [건축사](https://hubs.mozilla.com/8JFCY2v/0001)
   - [5·18 추모공간](https://hubs.mozilla.com/YuLEPak/worthy-lime-picnic)
 ### 업무
-- [ ] [2022 시맨틱 데이터 검색](http://dh.aks.ac.kr/hanyang2/wiki/index.php/Query_2022)에서 `photoalbum:창덕궁:진선문`을 검색했을 때 'dh.aks.ac.kr에서 연결을 거부했습니다' 오류가 뜨는 경우가 있음. 문제 없이 잘 되는 사람도 있으니 개별 브라우저 세팅의 문제인 듯한데 진단 필요!
+- [X] [2022 시맨틱 데이터 검색](http://dh.aks.ac.kr/hanyang2/wiki/index.php/Query_2022)에서 `photoalbum:창덕궁:진선문`을 검색했을 때 '`dh.aks.ac.kr에서 연결을 거부했습니다`' 오류가 뜨는 경우가 있음. 문제 없이 잘 되는 사람도 있으니 개별 브라우저 세팅의 문제인 듯한데 진단 필요!
   - `chrome://flags/`의 strict site isolation 옵션은 없어짐
+  - [iframe 에 페이지가 뜨지 않는 경우 X-Frame-Options](https://wony.kr/iframe-에-페이지가-뜨지-않는-경우-x-frame-options/) 참고!
+    - 개발자 도구로 확인한 결과, `Refused to display 'http://dh.aks.ac.kr/' in a frame chrome-error://chromewebdata/:1 because it set 'X-Frame-Options' to 'deny'`라는 메시지가 뜨는 것을 확인함
+    - X-Frame-Options는 iframe 태그 등에서 외부 참조가 가능 또는 불가능하게 설정할 수 있는 통신 설정
+    - 이 설정은 서버 관리자에 의해 변경이 가능함
+      - 아파치 웹 서버 기준 `/etc/apache2/conf-available/security.conf` 경로의 conf 파일에서 `Header set X-Frame-Options` 값을 변경해 주면 됨
+    - 왜 일부 인원에 대해서만 이런 문제가 발생하는지는 파악하지 못함
+    - 개개인은 [Ignore X-Frame headers](https://chrome.google.com/webstore/detail/ignore-x-frame-headers/gleekbfjekiniecknbkamfmkohkpodhe)라는 chrome extension을 설치하여 문제를 우회할 수 있음
 ## 15주차. 주니어 학술대회
 - [2022 인문정보학 주니어 학술대회](http://dh.aks.ac.kr/Edu/wiki/index.php/2022_인문정보학_주니어_학술대회)
