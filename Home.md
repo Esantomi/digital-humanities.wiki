@@ -38,6 +38,7 @@ DHaein의 DH wiki에 오신 것을 환영합니다.
 - 디지털 인문학 논문 데이터 명기 방법
   - `예) 조원희. 네트워크 분석을 통해 본 원제국(元帝國) 성종-무종-인종 시기 조정(朝廷) - 몽골의 ‘한화’를 반박하는 또 하나의 방법론.`  
     ![image](https://user-images.githubusercontent.com/61646760/166422423-7d6cba86-483e-4dd7-a2aa-accbd01d1029.png)
+- [DH Theses](http://dh.aks.ac.kr/wiki/index.php/DH_Theses)
 
 ## 발제 자료
 ### 2022
