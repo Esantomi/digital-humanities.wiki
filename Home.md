@@ -18,6 +18,8 @@ DHaein의 DH wiki에 오신 것을 환영합니다.
 ### 3차
 - [시맨틱웹과한국학자료](https://github.com/Esantomi/digital-humanities/wiki/시맨틱웹과한국학자료)
 - [인문지식처리와프로그래밍](https://github.com/Esantomi/digital-humanities/wiki/인문지식처리와프로그래밍)
+### 4차 (청강)
+- [디지털아카이브와지식네트워크](https://github.com/Esantomi/digital-humanities/wiki/디지털아카이브와지식네트워크)
 
 ## 비DH 강의
 ### 1차
