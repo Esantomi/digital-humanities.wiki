@@ -32,6 +32,7 @@ DHaein의 DH wiki에 오신 것을 환영합니다.
 
 ## 개인 학습
 - [Azure Fundamentals](https://github.com/Esantomi/digital-humanities/wiki/Azure-Fundamentals)
+- [AKS한문시험](https://github.com/Esantomi/digital-humanities/wiki/AKS한문시험)
 
 ## 논문 관련
 - 학위 논문
