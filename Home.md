@@ -21,6 +21,8 @@ DHaein의 DH wiki에 오신 것을 환영합니다.
 ### 4차 (청강)
 - [디지털아카이브와지식네트워크](https://github.com/Esantomi/digital-humanities/wiki/디지털아카이브와지식네트워크)
 - [LOD 모델링 특강](https://github.com/Esantomi/digital-humanities/wiki/LOD-모델링-특강)
+### 5차 (청강)
+- [참조정보 TEI 인코딩을 통한 인도철학사의 재구성](https://github.com/Esantomi/digital-humanities/wiki/참조정보-TEI-인코딩을-통한-인도철학사의-재구성)
 
 ## 비DH 강의
 ### 1차
