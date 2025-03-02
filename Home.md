@@ -5,24 +5,26 @@ DHaein의 DH wiki에 오신 것을 환영합니다.
 - 아래 링크를 통해 정리한 자료를 살펴볼 수 있습니다.
 
 ## DH 강의
-### 1차
+### 석사 1차
 - [인문정보데이터베이스](https://github.com/Esantomi/digital-humanities/wiki/인문정보데이터베이스)
 - [인문지식처리와통계](https://github.com/Esantomi/digital-humanities/wiki/인문지식처리와통계)
 - [드론 특강](https://github.com/Esantomi/digital-humanities/wiki/드론-특강)
 - [파빌리온 특강](https://github.com/Esantomi/digital-humanities/wiki/파빌리온-특강)
-### 2차
+### 석사 2차
 - [전자문서와하이퍼텍스트](https://github.com/Esantomi/digital-humanities/wiki/전자문서와하이퍼텍스트)
 - [멀티미디어콘텐츠](https://github.com/Esantomi/digital-humanities/wiki/멀티미디어콘텐츠)
 - [인문정보편찬연구II](https://github.com/Esantomi/digital-humanities/wiki/인문정보편찬연구II)
 - [연구개발프로젝트수행방법론](https://github.com/Esantomi/digital-humanities/wiki/연구개발프로젝트수행방법론)
-### 3차
+### 석사 3차
 - [시맨틱웹과한국학자료](https://github.com/Esantomi/digital-humanities/wiki/시맨틱웹과한국학자료)
 - [인문지식처리와프로그래밍](https://github.com/Esantomi/digital-humanities/wiki/인문지식처리와프로그래밍)
-### 4차 (청강)
+### 석사 4차 (청강)
 - [디지털아카이브와지식네트워크](https://github.com/Esantomi/digital-humanities/wiki/디지털아카이브와지식네트워크)
 - [LOD 모델링 특강](https://github.com/Esantomi/digital-humanities/wiki/LOD-모델링-특강)
-### 5차 (청강)
+### 석사 5차 (청강)
 - [참조정보 TEI 인코딩을 통한 인도철학사의 재구성](https://github.com/Esantomi/digital-humanities/wiki/참조정보-TEI-인코딩을-통한-인도철학사의-재구성)
+### 박사 1차
+- [외국어디지털콘텐츠편찬방법론](https://github.com/Esantomi/digital-humanities/wiki/외국어디지털콘텐츠편찬방법론)
 
 ## 비DH 강의
 ### 1차
