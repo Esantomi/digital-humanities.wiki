@@ -25,6 +25,7 @@ DHaein의 DH wiki에 오신 것을 환영합니다.
 - [참조정보 TEI 인코딩을 통한 인도철학사의 재구성](https://github.com/Esantomi/digital-humanities/wiki/참조정보-TEI-인코딩을-통한-인도철학사의-재구성)
 ### 박사 1차
 - [외국어디지털콘텐츠편찬방법론](https://github.com/Esantomi/digital-humanities/wiki/외국어디지털콘텐츠편찬방법론)
+- [DH논문리뷰 (청강)](https://github.com/Esantomi/digital-humanities/wiki/DH논문리뷰)
 
 ## 비DH 강의
 ### 1차
